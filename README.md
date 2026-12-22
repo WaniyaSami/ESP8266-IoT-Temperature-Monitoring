@@ -47,7 +47,7 @@ The DHT11 sensor is connected to the ESP8266 NodeMCU as follows:
 The following diagram illustrates the hardware connections
 between the ESP8266 NodeMCU and DHT11 sensor.
 
-![ESP8266 and DHT11 Circuit Connection Diagram](Images/circuit-diagram.png)
+![ESP8266 and DHT11 Circuit Connection Diagram](Images/circuit.png)
 
 *Note: This is an illustrative wiring diagram, not an actual
 photograph of the physical hardware setup.*
